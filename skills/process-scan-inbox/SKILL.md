@@ -111,6 +111,8 @@ After every verification passes, atomically record a `filed` disposition with th
 
 Complete only when source files, immutable batch evidence and terminal disposition, confirmed plan, knowledge pages, agent state, index, and lint agree.
 
+After filing, offer the optional OCRia-1 transcript (`transcribe.py <doc-id or path>`, README section *Optional OCRia-1 transcript*) for hard OCR cases: lab or other dense tables, poor scans, faint or shaded print, stamps, box-printed codes; never run it by default (~90 s per page, ~6 GB download).
+
 ## 6. Report
 
 Lead with the outcome and the spot-check Page link. List filed or deliberately skipped documents, urgent actions, and unresolved items. Keep the response short and point to paths for detail.
